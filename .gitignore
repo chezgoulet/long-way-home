@@ -1,5 +1,6 @@
 # build trees
 build/
+build-*/
 build64/
 build32/
 cmake-build-*/
@@ -23,6 +24,10 @@ out/
 dist/
 *.log
 
+# generated post tables (tools/posts/gen-posts.py): the generator is the source, its output is not
+# committed -- a committed copy goes stale silently and invites hand-editing
+data/posts/
+
 # editors / os
 .vscode/
 .idea/
@@ -30,3 +35,7 @@ dist/
 .DS_Store
 __pycache__/
 *.pyc
+.validate-build/
+
+# the voice spike scratch: generated audio and references live here and never ship
+voice-scratch/
